@@ -57,10 +57,10 @@ export default function Contact() {
       id="contact"
       className="mx-auto max-w-3xl px-6 py-24 text-center"
     >
-      <h2 className="text-3xl font-bold text-white">Get In Touch</h2>
-      <div className="mx-auto mt-1 h-1 w-12 rounded-full bg-[#38bdf8]" />
+      <h2 className="text-3xl font-bold text-foreground">Get In Touch</h2>
+      <div className="mx-auto mt-1 h-1 w-12 rounded-full bg-accent" />
 
-      <p className="mt-6 text-[#94a3b8]">
+      <p className="mt-6 text-muted">
         Have a question or want to work together? Feel free to reach out.
       </p>
 
@@ -72,7 +72,7 @@ export default function Contact() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.label}
-            className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 text-[#94a3b8] transition-all duration-200 hover:border-[#38bdf8]/40 hover:text-[#38bdf8]"
+            className="flex h-12 w-12 items-center justify-center rounded-full border border-border text-muted transition-all duration-200 hover:border-accent/40 hover:text-accent-light"
           >
             {social.icon}
           </a>
