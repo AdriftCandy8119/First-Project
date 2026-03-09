@@ -19,7 +19,7 @@ export default function Hero() {
       >
         <div className="h-36 w-36 overflow-hidden rounded-full border-2 border-accent/40 shadow-lg shadow-accent/20 sm:h-44 sm:w-44">
           <Image
-            src="/images/headshot.jpg"
+            src="/headshot.jpg"
             alt="Hazem headshot"
             width={176}
             height={176}
